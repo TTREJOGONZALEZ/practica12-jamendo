@@ -1,0 +1,63 @@
+Leyendo respuesta.json: no se hicieron consultas a la API.
+
+Registros iniciales: 400
+
+Tipos al cargar:
+id                str
+cancion           str
+artista           str
+genero            str
+duracion_seg    int64
+escuchas        int64
+fecha             str
+
+Faltantes iniciales:
+id              0
+cancion         0
+artista         0
+genero          0
+duracion_seg    0
+escuchas        0
+fecha           0
+duracion_seg: 0 valores perdidos al convertir.
+escuchas: 0 valores perdidos al convertir.
+fecha: 0 valores perdidos al convertir.
+Eliminadas por faltar datos esenciales: 0
+Eliminadas por duración, escuchas o género inválidos: 0
+Duplicados por ID eliminados: 38
+Si una canción está en varios grupos, se conserva el primero: rock, pop, jazz, electronic.
+
+Tipos finales:
+id                         str
+cancion                    str
+artista                    str
+genero                     str
+duracion_seg             int64
+escuchas                 int64
+fecha           datetime64[us]
+duracion_min           float64
+
+Faltantes finales:
+id              0
+cancion         0
+artista         0
+genero          0
+duracion_seg    0
+escuchas        0
+fecha           0
+duracion_min    0
+
+Registros utilizables: 362
+
+Canciones por grupo:
+genero
+electronic     83
+jazz           99
+pop            80
+rock          100
+El intervalo 3.4–3.9 min reúne 66 canciones (18.2%). La mediana es 3.75 minutos; el intervalo más frecuente no implica mayoría.
+Rock registra 4.29 minutos en promedio, frente a 3.82 de Pop. La comparación corresponde a la muestra y puede verse afectada por canciones muy largas.
+Spearman ρ = -0.051: asociación negativa débil según umbrales descriptivos 0.3 y 0.7. No demuestra causalidad; la antigüedad y promoción también pueden influir.
+Electrónica tiene un rango intercuartílico de 2.64 minutos. Los puntos fuera de los bigotes son posibles valores atípicos, no necesariamente errores.
+
+Se guardaron cuatro imágenes en graficas/ y sus lecturas en lecturas.txt.

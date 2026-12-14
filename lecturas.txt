@@ -1,0 +1,14 @@
+Resultados de la muestra de Jamendo; no representan toda la música.
+Los grupos proceden de etiquetas de consulta y pueden solaparse; se deduplicó por ID.
+
+¿En qué duraciones se concentran las canciones?
+El intervalo 3.4–3.9 min reúne 66 canciones (18.2%). La mediana es 3.75 minutos; el intervalo más frecuente no implica mayoría.
+
+¿Cómo cambia la duración promedio entre grupos?
+Rock registra 4.29 minutos en promedio, frente a 3.82 de Pop. La comparación corresponde a la muestra y puede verse afectada por canciones muy largas.
+
+¿Qué relación hay entre duración y escuchas?
+Spearman ρ = -0.051: asociación negativa débil según umbrales descriptivos 0.3 y 0.7. No demuestra causalidad; la antigüedad y promoción también pueden influir.
+
+¿Qué grupo presenta mayor dispersión de duración?
+Electrónica tiene un rango intercuartílico de 2.64 minutos. Los puntos fuera de los bigotes son posibles valores atípicos, no necesariamente errores.

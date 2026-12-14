@@ -1,0 +1,6 @@
+# La llave de Jamendo nunca se sube
+token.txt
+*.tmp
+__pycache__/
+.venv/
+venv/
